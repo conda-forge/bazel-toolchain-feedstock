@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: bazel-toolchain
-  version: "0.5.12"
+  version: "0.5.13"
 
 package:
   name: ${{ name|lower }}
